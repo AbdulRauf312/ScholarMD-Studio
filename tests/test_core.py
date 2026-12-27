@@ -57,7 +57,10 @@ class CoreTests(unittest.TestCase):
             got = subprocess.check_output(
                 [sys.executable, "-c", "import app_paths;print(app_paths.INPUT_DIR)"],
                 cwd=APP, env=env, text=True).strip()
-            self.assertEqual(Path(got), Path(folder) / "input_pdfs")
+            self.assertEqual(
+                Path(got).resolve(),
+                (Path(folder) / "input_pdfs").resolve()
+            )
 
     def test_marker_optional_by_default(self):
         with patch.dict(os.environ, {"SCHOLARMD_ENABLE_MARKER": "0"}):
