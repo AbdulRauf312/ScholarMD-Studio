@@ -5,7 +5,6 @@
 
 **Scientific documents. AI-ready Markdown.**
 
-Windows x64 · Python 3.12 · Source beta · AGPL-3.0
 ![Tests](https://github.com/AbdulRauf312/ScholarMD-Studio/actions/workflows/tests.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-blue)
