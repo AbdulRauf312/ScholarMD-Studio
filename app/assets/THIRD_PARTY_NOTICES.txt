@@ -1,0 +1,16 @@
+ScholarMD Studio 1.0.0 Beta — source edition
+Copyright (c) 2026 Abdul Rauf (original code and branding)
+Original software: GNU AGPL v3. See LICENSE and THIRD_PARTY_NOTICES.md
+in the source repository. Third-party components retain their own licenses.
+
+PyMuPDF / PyMuPDF4LLM: AGPL v3 or Artifex commercial license.
+https://artifex.com/licensing
+RapidOCR: Apache-2.0 code; verify exact OCR model terms.
+https://github.com/RapidAI/RapidOCR
+Marker and Indra OCR: Apache-2.0 code; separate default model license.
+https://huggingface.co/datalab-to/indra-ocr/blob/main/LICENSE
+Default Indra model weights are not included. Use Marker only after
+reviewing the exact model license and confirming permitted use.
+See docs/marker.md. Noncommercial use is not a blanket exception.
+Additional third-party libraries and native components have their
+own notices. This source-only notice is not binary redistribution clearance.

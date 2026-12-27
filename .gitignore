@@ -1,0 +1,48 @@
+# Local Python and editor environments
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+# Private user documents, outputs, logs and caches
+/input_pdfs/
+/output_pymupdf/
+/output_marker/
+/resources/
+/models/
+/.cache/
+/data/
+*.pdf
+*.log
+*.tmp
+# Model weights and compiled artifacts
+*.onnx
+*.safetensors
+*.npz
+*.pt
+*.pth
+*.bin
+*.dll
+*.exe
+*.zip
+*.whl
+/runtime_main/
+/runtime_marker/
+/_internal/
+/build/
+/dist/
+/ScholarMD_build/
+/ScholarMD_brand_build/
+/installer_output/
+# Local credentials, configuration and machine-specific files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+audit_*.json
+Thumbs.db
+.DS_Store

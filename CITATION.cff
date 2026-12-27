@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use ScholarMD Studio in research, please cite this software."
+title: "ScholarMD Studio"
+type: software
+authors:
+  - family-names: Rauf
+    given-names: Abdul
+version: "1.0.0-beta"
+license: AGPL-3.0-only
