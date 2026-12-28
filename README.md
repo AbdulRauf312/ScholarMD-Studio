@@ -25,6 +25,38 @@ ScholarMD Studio is a research-oriented PDF-to-Markdown desktop application for 
 - Local document processing; a one-time dependency, model and tokenizer setup may require network access. Offline operation after setup depends on whether all assets are present.
 - Light and dark appearance modes.
 
+
+## Application Screenshots
+
+### PDF-to-Markdown Conversion
+
+ScholarMD Studio provides a desktop interface with light and dark appearance modes for converting scientific PDF documents into AI-ready Markdown.
+
+| Light Mode | Dark Mode |
+| --- | --- |
+| ![Converter Light Mode](docs/screenshots/01_converter_light.png) | ![Converter Dark Mode](docs/screenshots/02_converter_dark.png) |
+
+### Performance Dashboard
+
+Monitor estimated token consumption, token reduction, conversion time, and document quality warnings.
+
+![Performance Dashboard](docs/screenshots/03_performance_dashboard.png)
+
+### Dual-Engine Comparison
+
+Compare PyMuPDF and Marker conversion results, processing times, and estimated token efficiency.
+
+![Dual-Engine Comparison](docs/screenshots/04_engine_comparison.png)
+
+### Markdown Output Management
+
+Access generated Markdown files, preview their contents, and copy extracted scientific text for further analysis.
+
+| Output File Manager | Markdown Preview |
+| --- | --- |
+| ![Output File Manager](docs/screenshots/05_output_manager.png) | ![Markdown Preview](docs/screenshots/06_markdown_preview.png) |
+
+
 ## Quick start — Windows
 
 Install 64-bit Python 3.12. Extract or clone this repository and open PowerShell in its root (the directory containing this README and `app`).
